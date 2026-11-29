@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M.R.TEX | Quotation Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-toolbar no-print">
+  <div class="toolbar-inner">
+    <div>
+      <strong>M.R.TEX Quotation Generator</strong>
+      <span>Fast • Offline • Print-ready</span>
+    </div>
+    <div class="toolbar-actions">
+      <button class="btn btn-light" id="resetBtn">Reset</button>
+      <button class="btn btn-primary" id="printBtn">
+        Print / Save PDF
+      </button>
+    </div>
+  </div>
+</div>
+
+<main class="page">
+<section class="quotation">
+
+  <header class="company-header">
+    <div class="brand-area">
+      <label class="logo-box no-print" for="logoInput">
+        <img id="logoPreview" hidden>
+        <span id="logoPlaceholder">ADD<br>LOGO</span>
+        <input id="logoInput" type="file" accept="image/*" hidden>
+      </label>
+
+      <div class="brand-name">
+        <div class="company-name" contenteditable="true">M.R.TEX</div>
+        <div class="tagline" contenteditable="true">
+          For Your Textile Needs
+        </div>
+      </div>
+    </div>
+
+    <div class="company-details">
+      <div contenteditable="true">
+        Indenter of Circular Knitting Flat Knitting machine & Dyeing machine service & textile parts
+      </div>
+      <div contenteditable="true">
+        Office: H# 41, Road # Sayed Mridha, Tongi, Gazipur.
+      </div>
+      <div contenteditable="true">
+        Mobile No: 01923633517, 01673878908
+      </div>
+      <div contenteditable="true">
+        Email: mrtexinfo2010@gmail.com
+      </div>
+    </div>
+  </header>
+
+  <div class="date-row">
+    <label>Date:
+      <input id="quoteDate" type="date">
+    </label>
+  </div>
+
+  <section class="customer-block">
+    <div>
+      <strong>TO:</strong>
+      <input class="line-input" id="customerName"
+        placeholder="CUSTOMER / COMPANY NAME">
+    </div>
+
+    <div>
+      <strong>ADD:</strong>
+      <input class="line-input" id="customerAddress"
+        placeholder="CUSTOMER ADDRESS">
+    </div>
+
+    <div>
+      <strong>RE:</strong>
+      <input class="line-input subject-input" id="subject"
+        value="SALES QUOTATION FOR KNITTING MACHINE PARTS.">
+    </div>
+  </section>
+
+  <div class="section-caption" contenteditable="true">
+    KNITTING PARTS
+  </div>
+
+  <div class="table-wrap">
+    <table class="items-table">
+      <thead>
+        <tr>
+          <th class="col-no">NO.</th>
+          <th>DESCRIPTION</th>
+          <th class="col-picture">PICTURE</th>
+          <th class="col-qty">QUANTITY</th>
+          <th class="col-price">UNIT PRICE<br>TAKA</th>
+          <th class="col-total">TOTAL PRICE<br>TAKA</th>
+          <th class="action-col no-print">ACTION</th>
+        </tr>
+      </thead>
+
+      <tbody id="itemRows"></tbody>
+
+      <tfoot>
+        <tr>
+          <td colspan="5" class="total-label">Total Amount</td>
+          <td class="grand-total" id="grandTotal">0.00</td>
+          <td class="no-print"></td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div class="table-actions no-print">
+    <button class="btn btn-add" id="addRowBtn">
+      + Add Product
+    </button>
+    <span>Select a separate image for each product.</span>
+  </div>
+
+  <p class="amount-words">
+    <strong>TOTAL IN WORD:</strong>
+    <span id="amountWords">ZERO TAKA ONLY.</span>
+  </p>
+
+  <section class="terms">
+    <h3 contenteditable="true">Terms & Condition:</h3>
+
+    <div class="term-row">
+      <label>Payment</label>
+      <span>:</span>
+      <input id="paymentTerms"
+        value="By Cash in favor of M.R.TEX. (WITHOUT VAT & TAX)">
+    </div>
+
+    <div class="term-row">
+      <label>Delivery</label>
+      <span>:</span>
+      <input id="deliveryTerms"
+        value="Within one week after receiving the work order.">
+    </div>
+
+    <div class="term-row">
+      <label>Validity</label>
+      <span>:</span>
+      <input id="validityTerms"
+        placeholder="Quotation validity (optional)">
+    </div>
+  </section>
+
+  <p class="closing" contenteditable="true">
+    We hope, the quotation is in favor with your requirement.
+    If you have any question please don't hesitate to contact with us.
+  </p>
+
+  <p class="thanks" contenteditable="true">
+    Thank you very much & best regards
+  </p>
+
+  <footer class="signature">
+    <div class="signature-space"></div>
+
+    <div class="signatory" contenteditable="true">
+      <strong>AKM NAZMUL ISLAM</strong>
+      <span>Managing Director</span>
+      <span>M.R.TEX</span>
+      <span>Mobile No: 01911-677701</span>
+    </div>
+  </footer>
+
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
